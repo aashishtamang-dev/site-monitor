@@ -62,8 +62,13 @@ def check_once(url):
     try:
         r = requests.get(url, headers=HEADERS, timeout=TIMEOUT, allow_redirects=True)
         elapsed = time.time() - start
+        if r.status_code >= 500:
+            # Real server problem
+            return False, f"HTTP {r.status_code} (server error)", elapsed
         if r.status_code >= 400:
-            return False, f"HTTP {r.status_code}", elapsed
+            # The server answered, so it's up. 403/429 usually means the
+            # site's bot protection is blocking this checker, not an outage.
+            return True, f"HTTP {r.status_code} (answered, but blocked checker)", elapsed
         return True, f"HTTP {r.status_code}", elapsed
     except requests.exceptions.Timeout:
         return False, f"Timed out after {TIMEOUT}s", time.time() - start
