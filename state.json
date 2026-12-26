@@ -1,0 +1,14 @@
+{
+ "https://atsu.moe/": {
+  "checked": "2026-12-26T10:21:46.533973+00:00",
+  "ok": false
+ },
+ "https://comix.to/": {
+  "checked": "2026-12-26T10:21:47.124970+00:00",
+  "ok": true
+ },
+ "https://otakudown.com/": {
+  "checked": "2026-12-26T10:21:47.638028+00:00",
+  "ok": true
+ }
+}
