@@ -1,4 +1,5 @@
-# One site per line. Format: Name | URL   (lines starting with # are ignored)
-atsu.moe | https://atsu.moe/
-comix.to | https://comix.to/
-otakudown.com | https://otakudown.com/
+# One site per line. Format: Name | URL | optional text that must appear on the page
+# Lines starting with # are ignored.
+otakudown.com | https://otakudown.com/ | OtakuDown
+comix.to | https://comix.to/ | Comix
+atsu.moe | https://atsu.moe/ | Atsumaru
