@@ -1,20 +1,20 @@
 {
  "https://atsu.moe/": {
-  "checked": "2026-12-26T16:30:08.685458+00:00",
+  "checked": "2026-12-26T20:18:46.385688+00:00",
   "ok": true,
   "reason": "HTTP 403 (answered, but blocked checker)",
   "ssl_days": 55,
   "ssl_warned": false
  },
  "https://comix.to/": {
-  "checked": "2026-12-26T16:30:08.544613+00:00",
+  "checked": "2026-12-26T20:18:46.104247+00:00",
   "ok": true,
   "reason": "HTTP 200",
   "ssl_days": 56,
   "ssl_warned": false
  },
  "https://otakudown.com/": {
-  "checked": "2026-12-26T16:30:07.990587+00:00",
+  "checked": "2026-12-26T20:18:45.611284+00:00",
   "ok": true,
   "reason": "HTTP 200",
   "ssl_days": 73,
