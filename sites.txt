@@ -1,0 +1,4 @@
+# One site per line. Format: Name | URL   (lines starting with # are ignored)
+atsu.moe | https://atsu.moe/
+comix.to | https://comix.to/
+otakudown.com | https://otakudown.com/
