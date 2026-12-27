@@ -3,3 +3,5 @@
 otakudown.com | https://otakudown.com/ | OtakuDown
 comix.to | https://comix.to/ | Comix
 atsu.moe | https://atsu.moe/ | Atsumaru
+mangafire | https://mangafire.to/ | mangafire
+mangadot | https://mangadot.net/ | mangadot
