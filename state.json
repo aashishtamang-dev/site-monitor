@@ -1,34 +1,34 @@
 {
  "https://atsu.moe/": {
-  "checked": "2026-12-27T21:00:33.690219+00:00",
+  "checked": "2026-12-28T00:57:21.106025+00:00",
   "ok": true,
   "reason": "HTTP 403 (answered, but blocked checker)",
   "ssl_days": 54,
   "ssl_warned": false
  },
  "https://comix.to/": {
-  "checked": "2026-12-27T21:00:33.367262+00:00",
+  "checked": "2026-12-28T00:57:21.011036+00:00",
   "ok": true,
   "reason": "HTTP 200",
   "ssl_days": 55,
   "ssl_warned": false
  },
  "https://mangadot.net/": {
-  "checked": "2026-12-27T21:00:34.024699+00:00",
+  "checked": "2026-12-28T00:57:21.484416+00:00",
   "ok": true,
   "reason": "HTTP 403 (answered, but blocked checker)",
   "ssl_days": 62,
   "ssl_warned": false
  },
  "https://mangafire.to/": {
-  "checked": "2026-12-27T21:00:33.942972+00:00",
+  "checked": "2026-12-28T00:57:21.384589+00:00",
   "ok": true,
   "reason": "HTTP 200",
   "ssl_days": 38,
   "ssl_warned": false
  },
  "https://otakudown.com/": {
-  "checked": "2026-12-27T21:00:32.926365+00:00",
+  "checked": "2026-12-28T00:57:20.485549+00:00",
   "ok": true,
   "reason": "HTTP 200",
   "ssl_days": 72,
